@@ -11,11 +11,11 @@ Command-line To-Do List Manager (`todo.sh`) for the UNIX Systems module (CS11005
 
 | Name | Student ID | Role | Branch |
 |---|---|---|---|
-| [Name 1] | [ID] | Core script & argument parsing | `person1-core` |
-| [Name 2] | [ID] | Task CRUD (add / modify / delete / complete) | `person2-crud` |
-| [Name 3] | [ID] | Recurrence & date logic | `person3-recurrence` |
+| [Nahiyan Alim Khandaker] | [2745881] | Core script & argument parsing | `person1-core` |
+| [Oliver Donaldson] | [2728562] | Task CRUD (add / modify / delete / complete) | `person2-crud` |
+| [Wisdom Odukudu] | [2774152] | Recurrence & date logic | `person3-recurrence` |
 | [Name 4] | [ID] | View / filter / sort / search | `person4-display` |
-| [Name 5] | [ID] | Man page & group report | `person5-docs` |
+| [Reuben Clarke] | [2736166] | Man page & group report | `person5-docs` |
 | [Name 6] | [ID] | Bonus feature, QA, demo video | `person6-bonus` |
 
 ## Repository structure
