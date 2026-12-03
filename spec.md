@@ -12,6 +12,7 @@ text
 
 - Example `lists/work.txt`:
 1|Finish report|2024-12-01|high|work,presentation|incomplete|none
+
 2|Buy groceries|2024-11-10|medium|personal,shopping|incomplete|weekly
 
 text
